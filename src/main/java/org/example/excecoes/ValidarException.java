@@ -1,7 +1,7 @@
 package org.example.excecoes;
 
-public class ExceptionFrete extends Exception{
-    public ExceptionFrete(String mensagem){
+public class ValidarException extends RuntimeException {
+    public ValidarException(String mensagem){
         super(mensagem);
     }
 

@@ -1,7 +1,9 @@
-package org.example;
+package org.example.services;
 
-public class EntregaTextoFormatado {
-    public String formatar(Entrega entrega) {
+import org.example.dominio.Entrega;
+
+public class EntregaService {
+    public String formatarTextoComDadosDeEntrega(Entrega entrega) {
         return "Entrega:\n" +
                 "Destinatário: " + entrega.getDestinatario() + "\n" +
                 "Endereço: " + entrega.getEndereco() + "\n" +

@@ -1,4 +1,4 @@
-package org.example;
+package org.example.dominio;
 
 public class FreteExpresso implements CalculadoraFrete {
     private final double multiplicador = 1.5;

@@ -1,11 +1,12 @@
-package org.example;
+package org.example.factories;
 
+import org.example.dominio.CalculadoraFrete;
 import org.example.excecoes.ValidarException;
 
 import java.util.HashMap;
 import java.util.Map;
 
-public class FreteRegistry implements FreteFactory{
+public class FreteRegistry implements FreteFactory {
     private final Map<String, CalculadoraFrete> estrategias = new HashMap<>();
 
     public void registrar (String tipo, CalculadoraFrete calcularFrete) {
